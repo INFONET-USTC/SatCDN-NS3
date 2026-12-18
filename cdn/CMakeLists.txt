@@ -1,0 +1,30 @@
+build_lib(
+  LIBNAME cdn
+  SOURCE_FILES
+    model/cache-replacement-policy.cc
+    model/cdn-network-metric.cc
+    model/ocr-routing-strategy.cc
+    model/popularity-trace.cc
+    model/content-trace-generator.cc
+    model/origin-application.cc
+    model/cache-application.cc
+    model/client-application.cc
+    model/dns-server-application.cc
+    helper/cdn-helper.cc
+  HEADER_FILES
+    model/cache-resolution-observation.h
+    helper/cdn-overhead-observer.h
+    model/cache-replacement-policy.h
+    model/cdn-network-metric.h
+    model/ocr-routing-strategy.h
+    model/popularity-trace.h
+    model/content-trace-generator.h
+    model/origin-application.h
+    model/cache-application.h
+    model/client-application.h
+    model/dns-server-application.h
+    helper/cdn-helper.h
+  LIBRARIES_TO_LINK ${libinternet}
+  		    ${libapplications}
+  TEST_SOURCES
+)
